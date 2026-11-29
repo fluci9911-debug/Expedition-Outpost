@@ -73,6 +73,7 @@ After completing the old devil home one, I wanted to expand the miniature town w
 │   └── Tent.blend                        # rooftop camping tent model
 ├── production/
 │   └── expedition_outpost_printable.stl  # 16.3 cm 3D-printable STL
+│   └── expedition_outpost.step           # CAD STEP 
 ├── renders/                              # Workbench renders
 ├── journal_media/                        # progress screenshots & references
 ├── GUIDE.md                              # setup, slicing & printing guide
