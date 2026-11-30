@@ -143,8 +143,10 @@ Source file: [`BOM.csv`](./BOM.csv)
 ![Expedition Outpost Zine](./expeditionoutpost_zine.png)
 
 📄 **[View / Download Full Zine (PDF)](./expeditionoutpost_zine.pdf)**
+
 ---
-arigatō gozaimasu 🙇
+
+arigatō gozaimasu 🙇  
 Thanks for reading this/////
 
 Made for [Hack Club Embassy](https://embassy.hackclub.com) using Blender · Licensed under [MIT](./LICENSE).
