@@ -143,6 +143,7 @@ Source file: [`BOM.csv`](./BOM.csv)
 ![Expedition Outpost Zine](./expeditionoutpost_zine.png)
 
 📄 **[View / Download Full Zine (PDF)](./expeditionoutpost_zine.pdf)**
+---
 arigatō gozaimasu 🙇
 Thanks for reading this/////
 
