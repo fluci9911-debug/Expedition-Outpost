@@ -138,6 +138,12 @@ Source file: [`BOM.csv`](./BOM.csv)
 | **Total Estimated Material Cost** | **16.3cm Miniature (~345g)** | **$2.24 USD (₹207)** | _Estimated raw filament (15% Gyroid + supports)_                  |
 
 ---
+# ZINE
+
+![Expedition Outpost Zine](./expedition_outpost_zine.png)
+
+📄 **[View / Download Full Zine (PDF)](./expedition_outpost_zine.pdf)**
+
 
 arigatō gozaimasu 🙇
 Thanks for reading this/////
