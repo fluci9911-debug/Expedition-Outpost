@@ -35,7 +35,7 @@
 </div>
 
 - **Printables:** [expedition-outpost](https://www.printables.com/model/1930053-expedition-outpost)
-- **Hackatime:** [expedition outpost](https://hackatime.hackclub.com/?project=expedition+outpost) (~10h 32m total)
+- **Hackatime:** [expedition outpost](https://hackatime.hackclub.com/?project=expedition+outpost) 
 - **Lapse:** [1st](https://lapse.hackclub.com/timelapse/5gMjeaySzRgU) • [2nd](https://lapse.hackclub.com/timelapse/waWgyWxghDyp) • [3rd](https://lapse.hackclub.com/timelapse/YOqTFVAYcSKX) • [4th](https://lapse.hackclub.com/timelapse/JsHzHuTzYA3Y) • [5th](https://lapse.hackclub.com/timelapse/j7US5kIwX10x) • [6th](https://lapse.hackclub.com/timelapse/i70DBfXLXbXC) • [7th](https://lapse.hackclub.com/timelapse/1aij_S8ncqzF)
 
 **<p>
