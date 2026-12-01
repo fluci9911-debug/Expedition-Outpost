@@ -16,6 +16,6 @@
    * **Colorless Architectural White:** Clean matte finish highlighting pure geometry, depth, and shadows.
 
 3. **Documentation Layout & Grammar Polish:**  
-   I first hand-typed the raw journal notes and README myself; AI then helped organize everything into clean Markdown formats, fix typos, and polish grammar also ai helped me make Guide.md(with all details).
+   I first hand-typed the raw journal and then ; AI then helped organize everything into clean Markdown formats, fix typos, and polish grammar also ai helped me make Guide.md(with all details). **Note Readme is updated as said and written without any ai assistance**
 -----------------------------------
                                                                                                                              arigatō sensei🙇
